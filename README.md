@@ -11,12 +11,16 @@ Convert a 4D CT (breathing or heartbeat) into one set of Gaussian splats, withou
 
 ## Use
 
-1. Open `CTBakeGS_4D.html` in a current browser (Chrome recommended). Nothing to install, and the CT data stay on your computer.
-2. Load a 4D CT, either as a DICOM series or as a `.ct4d` file.
+1. Open `4D-CTBakeGS.html` in a current browser (Chrome recommended). Nothing to install, and the CT data stay on your computer.
+2. Load a 4D CT as a DICOM series.
 3. Choose a transfer function and convert. Ten phases take about 3–4 minutes.
 4. Export the result as a single HTML viewer to share or open later.
 
 Add `?bench=1` to a viewer's address to measure its frame rate.
+
+## Reproducing the paper
+
+`ct4d_from_dicom.py` packs a 4D CT into one `.ct4d` file, with the registration fields needed for the moved-splat comparison (see the top of the script). Opening the converter with `?study=1` runs the batch evaluation behind the tables of the paper.
 
 ## Data
 
@@ -26,7 +30,7 @@ For research and education only; not for diagnosis.
 
 ## Citation
 
-Paper: H. Fukuda and T. Hosoya, "4D CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats," arXiv (link to be added).
+Paper: H. Fukuda and T. Hosoya, "4D-CTBakeGS: Baking Photorealistic 4D CT into Eulerian Gaussian Splats," arXiv (link to be added).
 
 ## License
 
