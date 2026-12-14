@@ -1,8 +1,7 @@
-# 4D CTBakeGS
+# 4D-CTBakeGS
 
 ![4D CTBakeGS demo](readme_demo.gif)
 
-<!-- Drop readme_demo.mp4 here in the GitHub editor to embed the video. -->
 
 Convert a 4D CT (breathing or heartbeat) into one set of Gaussian splats, without training, and play it in a web browser. You can change the viewpoint, the cut plane and the instant freely.
 
